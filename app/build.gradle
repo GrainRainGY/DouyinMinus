@@ -1,0 +1,36 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.xposed.add'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.xposed.add"
+        minSdk 24
+        targetSdk 34
+        versionCode 126
+        versionName "1.3.2026050330"
+    }
+
+    buildTypes {
+        debug { minifyEnabled false }
+        release { minifyEnabled false }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    sourceSets {
+        main {
+            resources.srcDirs += ['src/main/resources']
+        }
+    }
+}
+
+dependencies {
+    compileOnly files('libs/api-101.jar')
+}
